@@ -1,11 +1,12 @@
 import express from 'express';
 const app = express();
-require('dotenv').config();
-import { connect } from 'require';
+import dotenv from 'dotenv';
+dotenv.config();
+import mongoose from 'mongoose';
 const PORT = process.env.PORT;
 const uri = process.env.MONGO_URI;
 
-connect(uri).then(
+mongoose.connect(uri).then(
     async() =>{
         console.log('Connected to MongoDB.')
 
