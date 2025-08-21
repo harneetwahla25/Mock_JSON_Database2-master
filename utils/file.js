@@ -1,9 +1,9 @@
-const fs = require('fs');
+const fs = require('fs').promises;
 const filepath = './database.json';
 
 async function readData(){
     try{
-        const data = await fs.readFile(filepath, "utf- 8");
+        const data = await fs.readFile(filepath, "utf-8");
         return JSON.parse(data);
     }catch (error){
         console.error("Error reading file:", error);
