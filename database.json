@@ -1,0 +1,22 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "John321",
+            "first_name": "John",
+            "email": "john@gmail.com"
+        },
+        {
+            "id": 2,
+            "username": "Janet321",
+            "first_name": "Janet",
+            "email": "Janet@gmail.com"
+        },
+        {
+            "id": 3,
+            "username": "Tarun321",
+            "first_name": "Tarun",
+            "email": "Tarun@gmail.com"
+        }
+    ]
+}
